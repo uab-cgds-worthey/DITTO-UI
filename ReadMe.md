@@ -13,7 +13,7 @@ annotations from various data sources. The higher the score, the more likely the
 
 ## Data
 
-DITTO-UI renders precomputed DITTO scores for variants extracted from [DITTOdb](https://s3.lts.rc.uab.edu/cgds-public/dittodb/dittodb.html).
+DITTO-UI renders precomputed DITTO scores for variants extracted from [DITTOdb](http://store.opencravat.org/modules/ditto/0.0.1/ditto.data.zip).
 
 ## Usage
 
